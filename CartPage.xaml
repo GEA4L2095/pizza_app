@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PizzaApp.CartPage">
+
+    <VerticalStackLayout Padding="20">
+
+        <Label Text="🛒 Корзина" FontSize="28" HorizontalOptions="Center"/>
+
+        <CollectionView x:Name="CartList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Label
+                        Text="{Binding PizzaName, StringFormat='{0} x {Binding Quantity}'}"/>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label
+            x:Name="TotalLabel"
+            FontSize="20"
+            TextColor="Green"
+            Margin="0,10"/>
+
+        <Button Text="Оформить заказ" Clicked="OnCheckoutClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>

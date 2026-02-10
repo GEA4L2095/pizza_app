@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PizzaApp.HomePage"
+    Title="Меню">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <Label
+                Text="🍕 Меню пиццы"
+                FontSize="24"
+                HorizontalOptions="Center" />
+
+            <CollectionView
+                x:Name="PizzaList"
+                ItemsLayout="VerticalList"
+                SelectionMode="None">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame
+                            BackgroundColor="#F8F8F8"
+                            CornerRadius="16"
+                            Padding="0"
+                            Margin="0,6"
+                            HasShadow="True">
+
+                            <VerticalStackLayout>
+
+                                <Image
+                                    Source="{Binding ImagePath}"
+                                    HeightRequest="160"
+                                    Aspect="AspectFill"
+                                    BackgroundColor="#DDD" />
+
+                                <VerticalStackLayout Padding="14" Spacing="8">
+
+                                    <Label
+                                        Text="{Binding Name}"
+                                        FontSize="18"
+                                        FontAttributes="Bold" />
+
+                                    <Label
+                                        Text="{Binding Description}"
+                                        FontSize="14"
+                                        TextColor="#555" />
+
+                                    <Label
+                                        Text="{Binding Price, StringFormat='Цена: {0} ₽'}"
+                                        FontSize="16"
+                                        TextColor="Green" />
+
+                                    <Button
+                                        Text="🛒 Добавить в корзину"
+                                        BackgroundColor="#FF9800"
+                                        TextColor="White"
+                                        CornerRadius="12"
+                                        Clicked="OnAddToCartClicked"
+                                        CommandParameter="{Binding .}" />
+
+                                </VerticalStackLayout>
+
+                            </VerticalStackLayout>
+                        </Frame>
+
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

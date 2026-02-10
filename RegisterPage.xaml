@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PizzaApp.RegisterPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="10">
+
+            <Label Text="Регистрация" FontSize="28" HorizontalOptions="Center" />
+
+            <Entry x:Name="NameEntry" Placeholder="Имя" />
+            <Entry x:Name="EmailEntry" Placeholder="Email" />
+            <Entry x:Name="PasswordEntry" Placeholder="Пароль" IsPassword="True" />
+            <Entry x:Name="PhoneEntry" Placeholder="Телефон" />
+            <Entry x:Name="AddressEntry" Placeholder="Адрес" />
+
+            <Button Text="Зарегистрироваться" Clicked="OnRegisterClicked" />
+
+            <Label x:Name="ResultLabel" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

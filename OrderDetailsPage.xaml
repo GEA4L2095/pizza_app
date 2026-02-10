@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PizzaApp.OrderDetailsPage"
+    Title="Состав заказа">
+
+    <VerticalStackLayout Padding="16">
+
+        <Label
+            Text="📦 Состав заказа"
+            FontSize="24"
+            HorizontalOptions="Center" />
+
+        <CollectionView
+            x:Name="ItemsList"
+            ItemsLayout="VerticalList">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Label
+                        Text="{Binding PizzaName, StringFormat='{0} x {Binding Quantity}'}"
+                        FontSize="16" />
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

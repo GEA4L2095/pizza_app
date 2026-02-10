@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="PizzaApp" mvid="56993777d64747df844cebc3bdbdcd63">
+  <java-to-managed>
+    <entry java-name="crc64600284a245ef1371/MainActivity" managed-name="PizzaApp.MainActivity, PizzaApp" managed-type-token-id="33554450" />
+    <entry java-name="crc64600284a245ef1371/MainApplication" managed-name="PizzaApp.MainApplication, PizzaApp" managed-type-token-id="33554451" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64600284a245ef1371/MainActivity" managed-name="PizzaApp.MainActivity, PizzaApp" managed-type-token-id="33554450" />
+    <entry java-name="crc64600284a245ef1371/MainApplication" managed-name="PizzaApp.MainApplication, PizzaApp" managed-type-token-id="33554451" />
+  </managed-to-java>
+</api>
